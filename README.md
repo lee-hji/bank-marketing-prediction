@@ -4,8 +4,6 @@
 
 2026-2 기계학습실습 기말 개별 프로젝트입니다. 실습과제와 같은 형식(Tabular 데이터, `train` / `test_x` / `sample_submission`)의 문제를 직접 정의하고 머신러닝으로 해결했습니다.
 
-- **발표 영상**: https://youtu.be/djSqTwnB81Y
-
 ---
 
 ## 1. 프로젝트 소개
